@@ -1,9 +1,9 @@
 Scripts Can be loaded through the following ways
-assets/data/Bopeebo.hx
-mods/yourmod/data/Bopeebo.hx
-mods/yourmod/scripts/script.hx
-mods/Global/scripts/globalScript.hx
-mods/Global/data/Bopeebo.hx
+-assets/data/Bopeebo.hx
+-mods/yourmod/data/Bopeebo.hx
+-mods/yourmod/scripts/script.hx
+-mods/Global/scripts/globalScript.hx
+-mods/Global/data/Bopeebo.hx
 ## Callbacks
 ### create()
 Called on start
